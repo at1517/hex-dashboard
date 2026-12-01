@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>月度良品率数据看板（数据至11月17日）</title>
+  <title>月度良品率数据看板（数据至11月29日）</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -309,12 +309,12 @@
           <div class="scroll-hint">↕ 自动滚动 · 鼠标悬停暂停</div>
           <div class="right-suggestion-wrap">
             <div class="right-suggestion-grid" id="suggestionGrid">
-              <div class="right-suggestion-item"><strong>大漏/氦检漏</strong> 预检+氦检合计5241件，重点排查钎焊焊缝与水室密封</div>
-              <div class="right-suggestion-item"><strong>翅片熔蚀/倾斜</strong> 647件，复核炉温窗口与钎剂涂覆量，稳定炉内气氛</div>
-              <div class="right-suggestion-item"><strong>呛管</strong> 566件集中在炉前，优化管路装夹定位与目检标准</div>
-              <div class="right-suggestion-item"><strong>护板移位</strong> 552件，检查护板工装定位与焊后搬运防变形</div>
-              <div class="right-suggestion-item"><strong>报废/掉带</strong> 合计954件，排查钎焊工装与焊环匹配，降低过程报废</div>
-              <div class="right-suggestion-item"><strong>间隙类不良</strong> 水室主板R角/支架集流管间隙561件，加强装配尺寸链管控</div>
+              <div class="right-suggestion-item"><strong>大漏/氦检漏</strong> 大漏3014+氦检漏1889件，钎焊与氦检工序为主，重点排查焊缝与水室密封</div>
+              <div class="right-suggestion-item"><strong>报废/呛管</strong> 报废881+呛管849件，炉前呛管集中，优化管路装夹定位与报废管控</div>
+              <div class="right-suggestion-item"><strong>护板移位</strong> 817件，检查护板工装定位与焊后搬运防变形</div>
+              <div class="right-suggestion-item"><strong>翅片熔蚀/倾斜</strong> 689件，复核炉温窗口与钎剂涂覆量，稳定炉内气氛</div>
+              <div class="right-suggestion-item"><strong>掉带/虚焊</strong> 掉带676+虚焊495件，排查钎焊工装与焊环匹配，降低过程不良</div>
+              <div class="right-suggestion-item"><strong>间隙类不良</strong> 水室主板R角534+支架集流管374件，加强装配尺寸链管控</div>
             </div>
           </div>
         </div>
@@ -331,51 +331,51 @@
     // Sheet1 汇总行：月度良品率（1–11月）
     const monthlyYieldOverall = [
       97.24, 97.29, 98.24, 97.79, 98.05,
-      98.06, 98.05, 97.14, 97.34, 97.80, 97.73
+      98.06, 98.05, 97.14, 97.34, 97.80, 97.61
     ];
 
     // Sheet1 各产品月度良品率（1–11月）
     const prodYieldData = {
-      'HTR':     [97.02, 97.85, 98.09, 97.49, 97.11, 96.44, 96.50, 96.07, 97.24, 96.66, 95.47],
-      'In Cond': [98.69, 98.57, 99.28, 99.07, 98.49, 99.11, 99.43, 99.21, 99.18, 99.40, 99.31],
-      'Evap':    [97.46, 98.08, 98.77, 98.57, 98.68, 98.50, 98.88, 97.70, 97.38, 98.46, 98.08],
-      'Cond':    [94.99, 94.11, 95.71, 95.60, 96.19, 96.69, 96.19, 94.15, 92.58, 93.70, 96.40],
-      'RAD':     [96.79, 97.79, 98.03, 96.59, 98.58, 98.33, 95.55, 98.69, 98.56, 98.22, 99.13],
-      'TOC':     [96.62, 95.73, 95.70, 94.08, 95.36, 97.46, 97.53, 91.98, 93.88, 89.02, 96.89]
+      'HTR':     [97.02, 97.85, 98.09, 97.49, 97.11, 96.44, 96.50, 96.07, 97.24, 96.66, 95.78],
+      'In Cond': [98.69, 98.57, 99.28, 99.07, 98.49, 99.11, 99.43, 99.21, 99.18, 99.40, 99.22],
+      'Evap':    [97.46, 98.08, 98.77, 98.57, 98.68, 98.50, 98.88, 97.70, 97.38, 98.46, 97.93],
+      'Cond':    [94.99, 94.11, 95.71, 95.60, 96.19, 96.69, 96.19, 94.15, 92.58, 93.70, 95.88],
+      'RAD':     [96.79, 97.79, 98.03, 96.59, 98.58, 98.33, 95.55, 98.69, 98.56, 98.22, 98.99],
+      'TOC':     [96.62, 95.73, 95.70, 94.08, 95.36, 97.46, 97.53, 91.98, 93.88, 89.02, 95.27]
     };
 
     // Sheet1 11月各产品良品率（柱状图）
     const novProdYield = {
-      'HTR': 95.47, 'In Cond': 99.31, 'Evap': 98.08,
-      'Cond': 96.40, 'RAD': 99.13, 'TOC': 96.89
+      'HTR': 95.78, 'In Cond': 99.22, 'Evap': 97.93,
+      'Cond': 95.88, 'RAD': 98.99, 'TOC': 95.27
     };
 
     // Sheet1 11月 KPI
-    const novTotalGood = 441026;  // 11月合格数量
-    const novTotalBad  = 10258;   // 11月不良数量
-    const novYield     = 97.73;   // 11月良品率
+    const novTotalGood = 665690;  // 11月合格数量
+    const novTotalBad  = 16291;   // 11月不良数量
+    const novYield     = 97.61;   // 11月良品率
 
     // ================================================================
     // 数据区 —— 底部三个模块来自 Sheet2「11月份明细」聚合
     // ================================================================
     const stationBad = {
-      '预检': 3364, '钎焊': 3205, '氦检': 1877, '炉前': 1129,
-      '干检（总成）': 235, '超声波': 195, '火焰焊长管': 124,
-      '亲水湿度检': 73, '点焊': 56
+      '钎焊': 5204, '预检': 5187, '氦检': 2982, '炉前': 1805,
+      '干检（总成）': 426, '超声波': 310, '火焰焊长管': 184,
+      '亲水湿度检': 127, '点焊': 66
     };
 
     const defectBad = {
-      '大漏': 1867, '其它': 1541, '氦检漏': 1232, '翅片熔蚀/倾斜': 647,
-      '呛管': 566, '护板移位': 552, '报废': 535, '掉带': 419,
-      '水室主板R角间隙': 326, '支架与集流管间隙': 235
+      '大漏': 3014, '其它': 2082, '氦检漏': 1889, '报废': 881,
+      '呛管': 849, '护板移位': 817, '翅片熔蚀/倾斜': 689, '掉带': 676,
+      '水室主板R角间隙': 534, '虚焊': 495
     };
 
-    // 11月产品不良明细（Sheet2 按产品聚合，合计 10258 与 Sheet1 一致）
+    // 11月产品不良明细（Sheet2 按产品聚合，合计 16291 与 Sheet1 一致）
     const productBad = {
-      'HTR': 4135, 'Evap': 3631, 'Cond': 1097,
-      'In Cond': 563, 'TOC': 449, 'RAD': 383
+      'Evap': 5789, 'HTR': 5788, 'Cond': 2046,
+      'TOC': 1000, 'In Cond': 983, 'RAD': 685
     };
-    const productBadTotal = 10258;
+    const productBadTotal = 16291;
 
     const prodNames = Object.keys(prodYieldData);
     const novProdNames = Object.keys(novProdYield);
@@ -677,10 +677,10 @@
       suggestionItems[0].style.background = 'rgba(6,182,212,0.08)';
     }
 
-    console.log('✅ 看板已加载（数据周期：2026年1–11月，明细截至11月17日）');
+    console.log('✅ 看板已加载（数据周期：2026年1–11月，明细截至11月29日）');
     console.log('📊 11月 KPI：不良', novTotalBad, '件 / 产出', novTotalGood, '件 / 良品率', novYield + '%');
-    console.log('🏭 工段TOP3：预检3364、钎焊3205、氦检1877');
-    console.log('🔥 失效模式TOP3：大漏1867、其它1541、氦检漏1232');
+    console.log('🏭 工段TOP3：钎焊5204、预检5187、氦检2982');
+    console.log('🔥 失效模式TOP3：大漏3014、其它2082、氦检漏1889');
   </script>
 </body>
 </html>
