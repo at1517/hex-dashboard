@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>月度良品率数据看板（数据至11月29日）</title>
+  <title>月度良品率数据看板（数据至12月16日）</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
   <style>
     :root {
@@ -236,15 +236,15 @@
       <div class="header-title"><h1>月度良品率数据看板</h1></div>
       <div class="header-stats">
         <div class="stat-item">
-          <span class="stat-label">📅 11月累计不良数</span>
+          <span class="stat-label">📅 12月累计不良数</span>
           <span class="stat-value red pulse" id="kpiBad">--</span>
         </div>
         <div class="stat-item">
-          <span class="stat-label">📦 11月累计产出</span>
+          <span class="stat-label">📦 12月累计产出</span>
           <span class="stat-value blue pulse" id="kpiOutput">--</span>
         </div>
         <div class="stat-item">
-          <span class="stat-label">📈 11月累计良品率</span>
+          <span class="stat-label">📈 12月累计良品率</span>
           <span class="stat-value green pulse" id="kpiYield">--</span>
         </div>
         <div class="stat-item">
@@ -257,21 +257,21 @@
 
     <div class="row-main">
       <div class="panel">
-        <div class="panel-header"><span class="panel-title">📉 月度良品率趋势 (1–11月)</span></div>
+        <div class="panel-header"><span class="panel-title">📉 月度良品率趋势 (1–12月)</span></div>
         <div class="panel-body">
           <div class="chart-container"><canvas id="trendChart"></canvas></div>
           <div class="chart-fallback">图表库加载失败<br>请检查网络连接后刷新</div>
         </div>
       </div>
       <div class="panel">
-        <div class="panel-header"><span class="panel-title">📊 各产品月度良品率对比 (1–11月)</span></div>
+        <div class="panel-header"><span class="panel-title">📊 各产品月度良品率对比 (1–12月)</span></div>
         <div class="panel-body">
           <div class="chart-container"><canvas id="productTrendChart"></canvas></div>
           <div class="chart-fallback">图表库加载失败<br>请检查网络连接后刷新</div>
         </div>
       </div>
       <div class="panel">
-        <div class="panel-header"><span class="panel-title">📌 11月各产品良品率（柱状）</span></div>
+        <div class="panel-header"><span class="panel-title">📌 12月各产品良品率（柱状）</span></div>
         <div class="panel-body">
           <div class="chart-container"><canvas id="octProductChart"></canvas></div>
           <div class="chart-fallback">图表库加载失败<br>请检查网络连接后刷新</div>
@@ -281,21 +281,21 @@
 
     <div class="row-bottom">
       <div class="panel">
-        <div class="panel-header"><span class="panel-title">🏭 11月不良 · 工段分布</span></div>
+        <div class="panel-header"><span class="panel-title">🏭 12月不良 · 工段分布</span></div>
         <div class="panel-body">
           <div class="chart-container"><canvas id="stationChart"></canvas></div>
           <div class="chart-fallback">图表库加载失败<br>请检查网络连接后刷新</div>
         </div>
       </div>
       <div class="panel">
-        <div class="panel-header"><span class="panel-title">🔥 TOP10 失效模式 (11月)</span></div>
+        <div class="panel-header"><span class="panel-title">🔥 TOP10 失效模式 (12月)</span></div>
         <div class="panel-body">
           <div class="chart-container"><canvas id="defectChart"></canvas></div>
           <div class="chart-fallback">图表库加载失败<br>请检查网络连接后刷新</div>
         </div>
       </div>
       <div class="panel">
-        <div class="panel-header"><span class="panel-title">📋 11月产品不良明细 & AI建议</span></div>
+        <div class="panel-header"><span class="panel-title">📋 12月产品不良明细 & AI建议</span></div>
         <div class="panel-body right-panel-body">
           <div class="right-table-wrap">
             <div class="right-table-scroll">
@@ -309,12 +309,12 @@
           <div class="scroll-hint">↕ 自动滚动 · 鼠标悬停暂停</div>
           <div class="right-suggestion-wrap">
             <div class="right-suggestion-grid" id="suggestionGrid">
-              <div class="right-suggestion-item"><strong>大漏/氦检漏</strong> 大漏3014+氦检漏1889件，钎焊与氦检工序为主，重点排查焊缝与水室密封</div>
-              <div class="right-suggestion-item"><strong>报废/呛管</strong> 报废881+呛管849件，炉前呛管集中，优化管路装夹定位与报废管控</div>
-              <div class="right-suggestion-item"><strong>护板移位</strong> 817件，检查护板工装定位与焊后搬运防变形</div>
-              <div class="right-suggestion-item"><strong>翅片熔蚀/倾斜</strong> 689件，复核炉温窗口与钎剂涂覆量，稳定炉内气氛</div>
-              <div class="right-suggestion-item"><strong>掉带/虚焊</strong> 掉带676+虚焊495件，排查钎焊工装与焊环匹配，降低过程不良</div>
-              <div class="right-suggestion-item"><strong>间隙类不良</strong> 水室主板R角534+支架集流管374件，加强装配尺寸链管控</div>
+              <div class="right-suggestion-item"><strong>氦检漏/大漏</strong> 氦检漏1694+大漏1248件，氦检与钎焊为主，重点排查焊缝与水室密封</div>
+              <div class="right-suggestion-item"><strong>管座脱落/间隙</strong> 管座脱落倾斜间隙805件，聚焦管座装配与焊接定位管控</div>
+              <div class="right-suggestion-item"><strong>报废/水室R角</strong> 报废501+水室主板R角间隙413件，降低过程报废、加强尺寸链管控</div>
+              <div class="right-suggestion-item"><strong>翅片熔蚀/呛管</strong> 翅片熔蚀倾斜341+呛管327件，复核炉温窗口与管路装夹定位</div>
+              <div class="right-suggestion-item"><strong>掉带/护板移位</strong> 掉带250+护板移位247件，排查钎焊工装与焊环匹配、护板定位</div>
+              <div class="right-suggestion-item"><strong>内漏/微漏</strong> 内漏244+微漏239件，加强氦检灵敏度与钎焊致密性管控</div>
             </div>
           </div>
         </div>
@@ -326,56 +326,56 @@
     // ================================================================
     // 数据区 —— 上方 KPI 与图表来自 Sheet1「月度良品率」
     // ================================================================
-    const monthLabels = ['1月','2月','3月','4月','5月','6月','7月','8月','9月','10月','11月'];
+    const monthLabels = ['1月','2月','3月','4月','5月','6月','7月','8月','9月','10月','11月','12月'];
 
-    // Sheet1 汇总行：月度良品率（1–11月）
+    // Sheet1 汇总行：月度良品率（1–12月）
     const monthlyYieldOverall = [
       97.24, 97.29, 98.24, 97.79, 98.05,
-      98.06, 98.05, 97.14, 97.34, 97.80, 97.61
+      98.06, 98.05, 97.14, 97.34, 97.80, 97.61, 97.72
     ];
 
-    // Sheet1 各产品月度良品率（1–11月）
+    // Sheet1 各产品月度良品率（1–12月）
     const prodYieldData = {
-      'HTR':     [97.02, 97.85, 98.09, 97.49, 97.11, 96.44, 96.50, 96.07, 97.24, 96.66, 95.78],
-      'In Cond': [98.69, 98.57, 99.28, 99.07, 98.49, 99.11, 99.43, 99.21, 99.18, 99.40, 99.22],
-      'Evap':    [97.46, 98.08, 98.77, 98.57, 98.68, 98.50, 98.88, 97.70, 97.38, 98.46, 97.93],
-      'Cond':    [94.99, 94.11, 95.71, 95.60, 96.19, 96.69, 96.19, 94.15, 92.58, 93.70, 95.88],
-      'RAD':     [96.79, 97.79, 98.03, 96.59, 98.58, 98.33, 95.55, 98.69, 98.56, 98.22, 98.99],
-      'TOC':     [96.62, 95.73, 95.70, 94.08, 95.36, 97.46, 97.53, 91.98, 93.88, 89.02, 95.27]
+      'HTR':     [97.02, 97.85, 98.09, 97.49, 97.11, 96.44, 96.50, 96.07, 97.24, 96.66, 95.78, 94.49],
+      'In Cond': [98.69, 98.57, 99.28, 99.07, 98.49, 99.11, 99.43, 99.21, 99.18, 99.40, 99.22, 99.50],
+      'Evap':    [97.46, 98.08, 98.77, 98.57, 98.68, 98.50, 98.88, 97.70, 97.38, 98.46, 97.93, 98.47],
+      'Cond':    [94.99, 94.11, 95.71, 95.60, 96.19, 96.69, 96.19, 94.15, 92.58, 93.70, 95.88, 96.96],
+      'RAD':     [96.79, 97.79, 98.03, 96.59, 98.58, 98.33, 95.55, 98.69, 98.56, 98.22, 98.99, 98.83],
+      'TOC':     [96.62, 95.73, 95.70, 94.08, 95.36, 97.46, 97.53, 91.98, 93.88, 89.02, 95.27, 98.49]
     };
 
-    // Sheet1 11月各产品良品率（柱状图）
+    // Sheet1 12月各产品良品率（柱状图）
     const novProdYield = {
-      'HTR': 95.78, 'In Cond': 99.22, 'Evap': 97.93,
-      'Cond': 95.88, 'RAD': 98.99, 'TOC': 95.27
+      'HTR': 94.49, 'In Cond': 99.50, 'Evap': 98.47,
+      'Cond': 96.96, 'RAD': 98.83, 'TOC': 98.49
     };
 
-    // Sheet1 11月 KPI
-    const novTotalGood = 665690;  // 11月合格数量
-    const novTotalBad  = 16291;   // 11月不良数量
-    const novYield     = 97.61;   // 11月良品率
+    // Sheet1 12月 KPI（产出取汇总表数据）
+    const novTotalGood = 408101;  // 12月合格数量（408100.5 取整）
+    const novTotalBad  = 9508;    // 12月不良数量
+    const novYield     = 97.72;   // 12月良品率
 
     // ================================================================
-    // 数据区 —— 底部三个模块来自 Sheet2「11月份明细」聚合
+    // 数据区 —— 底部三个模块来自 Sheet2「12月份明细」聚合
     // ================================================================
     const stationBad = {
-      '钎焊': 5204, '预检': 5187, '氦检': 2982, '炉前': 1805,
-      '干检（总成）': 426, '超声波': 310, '火焰焊长管': 184,
-      '亲水湿度检': 127, '点焊': 66
+      '钎焊': 3300, '氦检': 2604, '预检': 1999, '炉前': 804,
+      '干检（总成）': 333, '超声波': 247, '亲水湿度检': 93,
+      '点焊': 65, '火焰焊长管': 63
     };
 
     const defectBad = {
-      '大漏': 3014, '其它': 2082, '氦检漏': 1889, '报废': 881,
-      '呛管': 849, '护板移位': 817, '翅片熔蚀/倾斜': 689, '掉带': 676,
-      '水室主板R角间隙': 534, '虚焊': 495
+      '氦检漏': 1694, '大漏': 1248, '其它': 1082, '管座脱落/倾斜/间隙': 805,
+      '报废': 501, '水室主板R角间隙': 413, '翅片熔蚀/倾斜': 341, '呛管': 327,
+      '掉带': 250, '护板移位': 247
     };
 
-    // 11月产品不良明细（Sheet2 按产品聚合，合计 16291 与 Sheet1 一致）
+    // 12月产品不良明细（Sheet2 按产品聚合，合计 9508 与 Sheet1 一致）
     const productBad = {
-      'Evap': 5789, 'HTR': 5788, 'Cond': 2046,
-      'TOC': 1000, 'In Cond': 983, 'RAD': 685
+      'HTR': 4920, 'Evap': 2721, 'Cond': 893,
+      'RAD': 622, 'In Cond': 337, 'TOC': 15
     };
-    const productBadTotal = 16291;
+    const productBadTotal = 9508;
 
     const prodNames = Object.keys(prodYieldData);
     const novProdNames = Object.keys(novProdYield);
@@ -502,7 +502,7 @@
         }
       });
 
-      // 3.3 11月各产品良品率
+      // 3.3 12月各产品良品率
       const ctx3 = document.getElementById('octProductChart').getContext('2d');
       const novYieldArr = novProdNames.map(p => novProdYield[p]);
       const barColors = ['#f87171', '#60a5fa', '#4ade80', '#fb923c', '#a78bfa', '#22d3ee'];
@@ -632,7 +632,7 @@
     }
 
     // ================================================================
-    // 4. 11月产品不良明细表（Sheet2 聚合）
+    // 4. 12月产品不良明细表（Sheet2 聚合）
     // ================================================================
     const miniBody = document.getElementById('miniMonthlyBody');
     function buildRows() {
@@ -677,10 +677,10 @@
       suggestionItems[0].style.background = 'rgba(6,182,212,0.08)';
     }
 
-    console.log('✅ 看板已加载（数据周期：2026年1–11月，明细截至11月29日）');
-    console.log('📊 11月 KPI：不良', novTotalBad, '件 / 产出', novTotalGood, '件 / 良品率', novYield + '%');
-    console.log('🏭 工段TOP3：钎焊5204、预检5187、氦检2982');
-    console.log('🔥 失效模式TOP3：大漏3014、其它2082、氦检漏1889');
+    console.log('✅ 看板已加载（数据周期：2026年1–12月，明细截至12月16日）');
+    console.log('📊 12月 KPI：不良', novTotalBad, '件 / 产出', novTotalGood, '件 / 良品率', novYield + '%');
+    console.log('🏭 工段TOP3：钎焊3300、氦检2604、预检1999');
+    console.log('🔥 失效模式TOP3：氦检漏1694、大漏1248、其它1082');
   </script>
 </body>
 </html>
